@@ -41,7 +41,7 @@ ul{
 li{
    display: flex;
    text-align: center;
-    border-bottom: 1px solid #ccc ;
+    border-bottom: 1px solid #eee ;
     padding: 10px ;
 }
 
@@ -54,14 +54,23 @@ button{
     font-weight: bold;
     color: white;
     cursor: pointer;
-    transform: 0.3s;
+    transition:  0.3s ease;
 }
 img{
     width: 160px;
     height: 160px;
     border-radius: 5%;
 }
-    button:hover{
-        
-        transform:  translatey(0.3)
+button:hover{
+    transform:translateY(-5PX) 
+}
+    footer p {
+
+        border: 1px solid red;
+        font-size: 0.9rem;
+        margin-top:  30px; 
+        color:#999;
+        padding-top: 10px;
     }
+
+
